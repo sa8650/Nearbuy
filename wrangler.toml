@@ -1,0 +1,9 @@
+# Local development and tests only. Production bindings live in Cloudflare Pages Settings.
+# Deliberately no pages_build_output_dir: Cloudflare Pages must not replace dashboard configuration.
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+
+[[r2_buckets]]
+binding = "STORAGE"

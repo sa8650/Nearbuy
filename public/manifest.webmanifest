@@ -1,0 +1,9 @@
+{
+  "name": "Nearbuy Electronics Classifieds",
+  "short_name": "Nearbuy",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#102a2a",
+  "icons": [{ "src": "/icons/mark.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

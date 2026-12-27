@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit the copy.
+APP_ENVIRONMENT=development
+SESSION_SECRET=replace-with-a-long-random-string
+ADMIN_SETUP_TOKEN=replace-with-a-one-time-token
+BREVO_API_KEY=
