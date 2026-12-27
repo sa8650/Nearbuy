@@ -4,7 +4,7 @@ Nearbuy is an electronics classified-advertisement marketplace for buyers and se
 
 Nearbuy is a coordination layer, **not a payment processor or delivery custodian**. It does not hold funds, verify bank transfers, or guarantee that an item will be delivered.
 
-## Stack
+## Stack.
 
 - React 19, React Router, TypeScript, Vite, and Tailwind CSS
 - Hono running as a Cloudflare Pages Function
