@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.dev.vars
+.wrangler/
+.wrangler/state/
+coverage/
+*.log
+.DS_Store

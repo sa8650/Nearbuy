@@ -1,0 +1,4433 @@
+[
+  {
+    "division": "Dhaka",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Chattogram",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Khulna",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Barishal",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Sylhet",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Rangpur",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "",
+    "upazila": "",
+    "area": "",
+    "level": "division"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Adabor",
+    "area": "Adabor",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Badda",
+    "area": "Badda",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Banani",
+    "area": "Banani",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Bashundhara",
+    "area": "Bashundhara",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Cantonment",
+    "area": "Cantonment",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Chawkbazar",
+    "area": "Chawkbazar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Dakshinkhan",
+    "area": "Dakshinkhan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Demra",
+    "area": "Demra",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Dhamrai",
+    "area": "Dhamrai",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Dhanmondi",
+    "area": "Dhanmondi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Dohar",
+    "area": "Dohar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Farmgate",
+    "area": "Farmgate",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Gulshan",
+    "area": "Gulshan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Hazaribagh",
+    "area": "Hazaribagh",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Jatrabari",
+    "area": "Jatrabari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Kafrul",
+    "area": "Kafrul",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Kamrangirchar",
+    "area": "Kamrangirchar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Keraniganj",
+    "area": "Keraniganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Khilgaon",
+    "area": "Khilgaon",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Khilkhet",
+    "area": "Khilkhet",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Kotwali",
+    "area": "Kotwali",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Lalbagh",
+    "area": "Lalbagh",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Mirpur",
+    "area": "Mirpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Mohakhali",
+    "area": "Mohakhali",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Mohammadpur",
+    "area": "Mohammadpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Motijheel",
+    "area": "Motijheel",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Mugda",
+    "area": "Mugda",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Nawabganj",
+    "area": "Nawabganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "New Market",
+    "area": "New Market",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Pallabi",
+    "area": "Pallabi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Paltan",
+    "area": "Paltan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Ramna",
+    "area": "Ramna",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Rampura",
+    "area": "Rampura",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Sabujbagh",
+    "area": "Sabujbagh",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Savar",
+    "area": "Savar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Shah Ali",
+    "area": "Shah Ali",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Shahbagh",
+    "area": "Shahbagh",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Sher-e-Bangla Nagar",
+    "area": "Sher-e-Bangla Nagar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Shyampur",
+    "area": "Shyampur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Sutrapur",
+    "area": "Sutrapur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Tejgaon",
+    "area": "Tejgaon",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Turag",
+    "area": "Turag",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Uttara",
+    "area": "Uttara",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Uttar Khan",
+    "area": "Uttar Khan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Vatara",
+    "area": "Vatara",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Dhaka",
+    "upazila": "Wari",
+    "area": "Wari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Alfadanga",
+    "area": "Alfadanga",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Bhanga",
+    "area": "Bhanga",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Boalmari",
+    "area": "Boalmari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Charbhadrasan",
+    "area": "Charbhadrasan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Faridpur Sadar",
+    "area": "Faridpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Madhukhali",
+    "area": "Madhukhali",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Nagarkanda",
+    "area": "Nagarkanda",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Sadarpur",
+    "area": "Sadarpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Faridpur",
+    "upazila": "Saltha",
+    "area": "Saltha",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Gazipur Sadar",
+    "area": "Gazipur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Kaliakair",
+    "area": "Kaliakair",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Kaliganj",
+    "area": "Kaliganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Kapasia",
+    "area": "Kapasia",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Konabari",
+    "area": "Konabari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Sreepur",
+    "area": "Sreepur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gazipur",
+    "upazila": "Tongi",
+    "area": "Tongi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "Gopalganj Sadar",
+    "area": "Gopalganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "Kashiani",
+    "area": "Kashiani",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "Kotalipara",
+    "area": "Kotalipara",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "Muksudpur",
+    "area": "Muksudpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Gopalganj",
+    "upazila": "Tungipara",
+    "area": "Tungipara",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Austagram",
+    "area": "Austagram",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Bajitpur",
+    "area": "Bajitpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Bhairab",
+    "area": "Bhairab",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Hossainpur",
+    "area": "Hossainpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Itna",
+    "area": "Itna",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Karimganj",
+    "area": "Karimganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Katiadi",
+    "area": "Katiadi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Kishoreganj Sadar",
+    "area": "Kishoreganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Kuliarchar",
+    "area": "Kuliarchar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Mithamain",
+    "area": "Mithamain",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Nikli",
+    "area": "Nikli",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Pakundia",
+    "area": "Pakundia",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Kishoreganj",
+    "upazila": "Tarail",
+    "area": "Tarail",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "Dasar",
+    "area": "Dasar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "Kalkini",
+    "area": "Kalkini",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "Madaripur Sadar",
+    "area": "Madaripur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "Rajoir",
+    "area": "Rajoir",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Madaripur",
+    "upazila": "Shibchar",
+    "area": "Shibchar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Daulatpur",
+    "area": "Daulatpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Ghior",
+    "area": "Ghior",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Harirampur",
+    "area": "Harirampur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Manikganj Sadar",
+    "area": "Manikganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Saturia",
+    "area": "Saturia",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Shivalaya",
+    "area": "Shivalaya",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Manikganj",
+    "upazila": "Singair",
+    "area": "Singair",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Gazaria",
+    "area": "Gazaria",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Lohajang",
+    "area": "Lohajang",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Munshiganj Sadar",
+    "area": "Munshiganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Sirajdikhan",
+    "area": "Sirajdikhan",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Sreenagar",
+    "area": "Sreenagar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Munshiganj",
+    "upazila": "Tongibari",
+    "area": "Tongibari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Araihazar",
+    "area": "Araihazar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Bandar",
+    "area": "Bandar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Fatullah",
+    "area": "Fatullah",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Narayanganj Sadar",
+    "area": "Narayanganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Rupganj",
+    "area": "Rupganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Siddhirganj",
+    "area": "Siddhirganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narayanganj",
+    "upazila": "Sonargaon",
+    "area": "Sonargaon",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Belabo",
+    "area": "Belabo",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Monohardi",
+    "area": "Monohardi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Narsingdi Sadar",
+    "area": "Narsingdi Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Palash",
+    "area": "Palash",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Raipura",
+    "area": "Raipura",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Narsingdi",
+    "upazila": "Shibpur",
+    "area": "Shibpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "Baliakandi",
+    "area": "Baliakandi",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "Goalanda",
+    "area": "Goalanda",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "Kalukhali",
+    "area": "Kalukhali",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "Pangsha",
+    "area": "Pangsha",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Rajbari",
+    "upazila": "Rajbari Sadar",
+    "area": "Rajbari Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Bhedarganj",
+    "area": "Bhedarganj",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Damudya",
+    "area": "Damudya",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Gosairhat",
+    "area": "Gosairhat",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Naria",
+    "area": "Naria",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Shariatpur Sadar",
+    "area": "Shariatpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Shariatpur",
+    "upazila": "Zajira",
+    "area": "Zajira",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Basail",
+    "area": "Basail",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Bhuapur",
+    "area": "Bhuapur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Delduar",
+    "area": "Delduar",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Dhanbari",
+    "area": "Dhanbari",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Ghatail",
+    "area": "Ghatail",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Gopalpur",
+    "area": "Gopalpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Kalihati",
+    "area": "Kalihati",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Madhupur",
+    "area": "Madhupur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Mirzapur",
+    "area": "Mirzapur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Nagarpur",
+    "area": "Nagarpur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Sakhipur",
+    "area": "Sakhipur",
+    "level": "area"
+  },
+  {
+    "division": "Dhaka",
+    "district": "Tangail",
+    "upazila": "Tangail Sadar",
+    "area": "Tangail Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Agrabad",
+    "area": "Agrabad",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Anwara",
+    "area": "Anwara",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Bakalia",
+    "area": "Bakalia",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Banshkhali",
+    "area": "Banshkhali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Bayazid",
+    "area": "Bayazid",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Boalkhali",
+    "area": "Boalkhali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Chandanaish",
+    "area": "Chandanaish",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Chandgaon",
+    "area": "Chandgaon",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Double Mooring",
+    "area": "Double Mooring",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "EPZ",
+    "area": "EPZ",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Fatikchhari",
+    "area": "Fatikchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Halishahar",
+    "area": "Halishahar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Hathazari",
+    "area": "Hathazari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Karnaphuli",
+    "area": "Karnaphuli",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Khulshi",
+    "area": "Khulshi",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Kotwali",
+    "area": "Kotwali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Lohagara",
+    "area": "Lohagara",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Mirsharai",
+    "area": "Mirsharai",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Pahartali",
+    "area": "Pahartali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Panchlaish",
+    "area": "Panchlaish",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Patenga",
+    "area": "Patenga",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Patiya",
+    "area": "Patiya",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Rangunia",
+    "area": "Rangunia",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Raozan",
+    "area": "Raozan",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Sandwip",
+    "area": "Sandwip",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Satkania",
+    "area": "Satkania",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chattogram",
+    "upazila": "Sitakunda",
+    "area": "Sitakunda",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Alikadam",
+    "area": "Alikadam",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Bandarban Sadar",
+    "area": "Bandarban Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Lama",
+    "area": "Lama",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Naikhongchhari",
+    "area": "Naikhongchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Rowangchhari",
+    "area": "Rowangchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Ruma",
+    "area": "Ruma",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Bandarban",
+    "upazila": "Thanchi",
+    "area": "Thanchi",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Akhaura",
+    "area": "Akhaura",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Ashuganj",
+    "area": "Ashuganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Bancharampur",
+    "area": "Bancharampur",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Bijoynagar",
+    "area": "Bijoynagar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Brahmanbaria Sadar",
+    "area": "Brahmanbaria Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Kasba",
+    "area": "Kasba",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Nabinagar",
+    "area": "Nabinagar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Nasirnagar",
+    "area": "Nasirnagar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Brahmanbaria",
+    "upazila": "Sarail",
+    "area": "Sarail",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Chandpur Sadar",
+    "area": "Chandpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Faridganj",
+    "area": "Faridganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Haimchar",
+    "area": "Haimchar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Haziganj",
+    "area": "Haziganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Kachua",
+    "area": "Kachua",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Matlab Dakshin",
+    "area": "Matlab Dakshin",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Matlab Uttar",
+    "area": "Matlab Uttar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Chandpur",
+    "upazila": "Shahrasti",
+    "area": "Shahrasti",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Barura",
+    "area": "Barura",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Brahmanpara",
+    "area": "Brahmanpara",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Burichang",
+    "area": "Burichang",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Chandina",
+    "area": "Chandina",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Chauddagram",
+    "area": "Chauddagram",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Cumilla Adarsha Sadar",
+    "area": "Cumilla Adarsha Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Cumilla Sadar Dakshin",
+    "area": "Cumilla Sadar Dakshin",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Daudkandi",
+    "area": "Daudkandi",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Debidwar",
+    "area": "Debidwar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Homna",
+    "area": "Homna",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Laksam",
+    "area": "Laksam",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Lalmai",
+    "area": "Lalmai",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Meghna",
+    "area": "Meghna",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Monohargonj",
+    "area": "Monohargonj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Muradnagar",
+    "area": "Muradnagar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Nangalkot",
+    "area": "Nangalkot",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cumilla",
+    "upazila": "Titas",
+    "area": "Titas",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Chakaria",
+    "area": "Chakaria",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Cox's Bazar Sadar",
+    "area": "Cox's Bazar Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Eidgaon",
+    "area": "Eidgaon",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Kutubdia",
+    "area": "Kutubdia",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Maheshkhali",
+    "area": "Maheshkhali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Pekua",
+    "area": "Pekua",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Ramu",
+    "area": "Ramu",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Teknaf",
+    "area": "Teknaf",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Cox's Bazar",
+    "upazila": "Ukhia",
+    "area": "Ukhia",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Chhagalnaiya",
+    "area": "Chhagalnaiya",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Daganbhuiyan",
+    "area": "Daganbhuiyan",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Feni Sadar",
+    "area": "Feni Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Fulgazi",
+    "area": "Fulgazi",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Parshuram",
+    "area": "Parshuram",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Feni",
+    "upazila": "Sonagazi",
+    "area": "Sonagazi",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Dighinala",
+    "area": "Dighinala",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Guimara",
+    "area": "Guimara",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Khagrachhari Sadar",
+    "area": "Khagrachhari Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Lakshmichhari",
+    "area": "Lakshmichhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Mahalchhari",
+    "area": "Mahalchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Manikchhari",
+    "area": "Manikchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Matiranga",
+    "area": "Matiranga",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Panchhari",
+    "area": "Panchhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Khagrachhari",
+    "upazila": "Ramgarh",
+    "area": "Ramgarh",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "Kamalnagar",
+    "area": "Kamalnagar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "Lakshmipur Sadar",
+    "area": "Lakshmipur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "Raipur",
+    "area": "Raipur",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "Ramganj",
+    "area": "Ramganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Lakshmipur",
+    "upazila": "Ramgati",
+    "area": "Ramgati",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Begumganj",
+    "area": "Begumganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Chatkhil",
+    "area": "Chatkhil",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Companiganj",
+    "area": "Companiganj",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Hatiya",
+    "area": "Hatiya",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Kabirhat",
+    "area": "Kabirhat",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Noakhali Sadar",
+    "area": "Noakhali Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Senbagh",
+    "area": "Senbagh",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Sonaimuri",
+    "area": "Sonaimuri",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Noakhali",
+    "upazila": "Subarnachar",
+    "area": "Subarnachar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Bagaichhari",
+    "area": "Bagaichhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Barkal",
+    "area": "Barkal",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Belaichhari",
+    "area": "Belaichhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Juraichhari",
+    "area": "Juraichhari",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Kaptai",
+    "area": "Kaptai",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Kawkhali",
+    "area": "Kawkhali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Langadu",
+    "area": "Langadu",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Naniarchar",
+    "area": "Naniarchar",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Rajasthali",
+    "area": "Rajasthali",
+    "level": "area"
+  },
+  {
+    "division": "Chattogram",
+    "district": "Rangamati",
+    "upazila": "Rangamati Sadar",
+    "area": "Rangamati Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Bagha",
+    "area": "Bagha",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Bagmara",
+    "area": "Bagmara",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Boalia",
+    "area": "Boalia",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Charghat",
+    "area": "Charghat",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Durgapur",
+    "area": "Durgapur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Godagari",
+    "area": "Godagari",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Matihar",
+    "area": "Matihar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Mohanpur",
+    "area": "Mohanpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Paba",
+    "area": "Paba",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Puthia",
+    "area": "Puthia",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Rajpara",
+    "area": "Rajpara",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Shah Makhdum",
+    "area": "Shah Makhdum",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Rajshahi",
+    "upazila": "Tanore",
+    "area": "Tanore",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Adamdighi",
+    "area": "Adamdighi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Bogura Sadar",
+    "area": "Bogura Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Dhunat",
+    "area": "Dhunat",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Dhupchanchia",
+    "area": "Dhupchanchia",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Gabtali",
+    "area": "Gabtali",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Kahaloo",
+    "area": "Kahaloo",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Nandigram",
+    "area": "Nandigram",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Sariakandi",
+    "area": "Sariakandi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Shajahanpur",
+    "area": "Shajahanpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Sherpur",
+    "area": "Sherpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Shibganj",
+    "area": "Shibganj",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Bogura",
+    "upazila": "Sonatala",
+    "area": "Sonatala",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "Bholahat",
+    "area": "Bholahat",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "Chapai Nawabganj Sadar",
+    "area": "Chapai Nawabganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "Gomastapur",
+    "area": "Gomastapur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "Nachole",
+    "area": "Nachole",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Chapai Nawabganj",
+    "upazila": "Shibganj",
+    "area": "Shibganj",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "Akkelpur",
+    "area": "Akkelpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "Joypurhat Sadar",
+    "area": "Joypurhat Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "Kalai",
+    "area": "Kalai",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "Khetlal",
+    "area": "Khetlal",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Joypurhat",
+    "upazila": "Panchbibi",
+    "area": "Panchbibi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Atrai",
+    "area": "Atrai",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Badalgachhi",
+    "area": "Badalgachhi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Dhamoirhat",
+    "area": "Dhamoirhat",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Manda",
+    "area": "Manda",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Mohadevpur",
+    "area": "Mohadevpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Naogaon Sadar",
+    "area": "Naogaon Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Niamatpur",
+    "area": "Niamatpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Patnitala",
+    "area": "Patnitala",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Porsha",
+    "area": "Porsha",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Raninagar",
+    "area": "Raninagar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Naogaon",
+    "upazila": "Sapahar",
+    "area": "Sapahar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Bagatipara",
+    "area": "Bagatipara",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Baraigram",
+    "area": "Baraigram",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Gurudaspur",
+    "area": "Gurudaspur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Lalpur",
+    "area": "Lalpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Naldanga",
+    "area": "Naldanga",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Natore Sadar",
+    "area": "Natore Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Natore",
+    "upazila": "Singra",
+    "area": "Singra",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Atgharia",
+    "area": "Atgharia",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Bera",
+    "area": "Bera",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Bhangura",
+    "area": "Bhangura",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Chatmohar",
+    "area": "Chatmohar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Faridpur",
+    "area": "Faridpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Ishwardi",
+    "area": "Ishwardi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Pabna Sadar",
+    "area": "Pabna Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Santhia",
+    "area": "Santhia",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Pabna",
+    "upazila": "Sujanagar",
+    "area": "Sujanagar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Belkuchi",
+    "area": "Belkuchi",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Chauhali",
+    "area": "Chauhali",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Kamarkhanda",
+    "area": "Kamarkhanda",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Kazipur",
+    "area": "Kazipur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Raiganj",
+    "area": "Raiganj",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Shahjadpur",
+    "area": "Shahjadpur",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Sirajganj Sadar",
+    "area": "Sirajganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Tarash",
+    "area": "Tarash",
+    "level": "area"
+  },
+  {
+    "division": "Rajshahi",
+    "district": "Sirajganj",
+    "upazila": "Ullapara",
+    "area": "Ullapara",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Batiaghata",
+    "area": "Batiaghata",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Dacope",
+    "area": "Dacope",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Daulatpur",
+    "area": "Daulatpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Dighalia",
+    "area": "Dighalia",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Dumuria",
+    "area": "Dumuria",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Khalishpur",
+    "area": "Khalishpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Khan Jahan Ali",
+    "area": "Khan Jahan Ali",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Khulna Sadar",
+    "area": "Khulna Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Koyra",
+    "area": "Koyra",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Paikgachha",
+    "area": "Paikgachha",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Phultala",
+    "area": "Phultala",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Rupsa",
+    "area": "Rupsa",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Sonadanga",
+    "area": "Sonadanga",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Khulna",
+    "upazila": "Terokhada",
+    "area": "Terokhada",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Bagerhat Sadar",
+    "area": "Bagerhat Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Chitalmari",
+    "area": "Chitalmari",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Fakirhat",
+    "area": "Fakirhat",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Kachua",
+    "area": "Kachua",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Mollahat",
+    "area": "Mollahat",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Mongla",
+    "area": "Mongla",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Morrelganj",
+    "area": "Morrelganj",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Rampal",
+    "area": "Rampal",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Bagerhat",
+    "upazila": "Sarankhola",
+    "area": "Sarankhola",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "upazila": "Alamdanga",
+    "area": "Alamdanga",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "upazila": "Chuadanga Sadar",
+    "area": "Chuadanga Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "upazila": "Damurhuda",
+    "area": "Damurhuda",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Chuadanga",
+    "upazila": "Jibannagar",
+    "area": "Jibannagar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Abhaynagar",
+    "area": "Abhaynagar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Bagherpara",
+    "area": "Bagherpara",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Chaugachha",
+    "area": "Chaugachha",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Jashore Sadar",
+    "area": "Jashore Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Jhikargachha",
+    "area": "Jhikargachha",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Keshabpur",
+    "area": "Keshabpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Manirampur",
+    "area": "Manirampur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jashore",
+    "upazila": "Sharsha",
+    "area": "Sharsha",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Harinakunda",
+    "area": "Harinakunda",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Jhenaidah Sadar",
+    "area": "Jhenaidah Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Kaliganj",
+    "area": "Kaliganj",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Kotchandpur",
+    "area": "Kotchandpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Maheshpur",
+    "area": "Maheshpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Jhenaidah",
+    "upazila": "Shailkupa",
+    "area": "Shailkupa",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Bheramara",
+    "area": "Bheramara",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Daulatpur",
+    "area": "Daulatpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Khoksa",
+    "area": "Khoksa",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Kumarkhali",
+    "area": "Kumarkhali",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Kushtia Sadar",
+    "area": "Kushtia Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Kushtia",
+    "upazila": "Mirpur",
+    "area": "Mirpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Magura",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Magura",
+    "upazila": "Magura Sadar",
+    "area": "Magura Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Magura",
+    "upazila": "Mohammadpur",
+    "area": "Mohammadpur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Magura",
+    "upazila": "Shalikha",
+    "area": "Shalikha",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Magura",
+    "upazila": "Sreepur",
+    "area": "Sreepur",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Meherpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Meherpur",
+    "upazila": "Gangni",
+    "area": "Gangni",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Meherpur",
+    "upazila": "Meherpur Sadar",
+    "area": "Meherpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Meherpur",
+    "upazila": "Mujibnagar",
+    "area": "Mujibnagar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Narail",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Narail",
+    "upazila": "Kalia",
+    "area": "Kalia",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Narail",
+    "upazila": "Lohagara",
+    "area": "Lohagara",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Narail",
+    "upazila": "Narail Sadar",
+    "area": "Narail Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Assasuni",
+    "area": "Assasuni",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Debhata",
+    "area": "Debhata",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Kalaroa",
+    "area": "Kalaroa",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Kaliganj",
+    "area": "Kaliganj",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Satkhira Sadar",
+    "area": "Satkhira Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Shyamnagar",
+    "area": "Shyamnagar",
+    "level": "area"
+  },
+  {
+    "division": "Khulna",
+    "district": "Satkhira",
+    "upazila": "Tala",
+    "area": "Tala",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Agailjhara",
+    "area": "Agailjhara",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Babuganj",
+    "area": "Babuganj",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Bakerganj",
+    "area": "Bakerganj",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Banaripara",
+    "area": "Banaripara",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Barishal Sadar",
+    "area": "Barishal Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Gournadi",
+    "area": "Gournadi",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Hizla",
+    "area": "Hizla",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Mehendiganj",
+    "area": "Mehendiganj",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Muladi",
+    "area": "Muladi",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barishal",
+    "upazila": "Wazirpur",
+    "area": "Wazirpur",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Amtali",
+    "area": "Amtali",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Bamna",
+    "area": "Bamna",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Barguna Sadar",
+    "area": "Barguna Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Betagi",
+    "area": "Betagi",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Patharghata",
+    "area": "Patharghata",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Barguna",
+    "upazila": "Taltali",
+    "area": "Taltali",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Bhola Sadar",
+    "area": "Bhola Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Borhanuddin",
+    "area": "Borhanuddin",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Char Fasson",
+    "area": "Char Fasson",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Daulatkhan",
+    "area": "Daulatkhan",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Lalmohan",
+    "area": "Lalmohan",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Manpura",
+    "area": "Manpura",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Bhola",
+    "upazila": "Tazumuddin",
+    "area": "Tazumuddin",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Jhalokathi",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Jhalokathi",
+    "upazila": "Jhalokathi Sadar",
+    "area": "Jhalokathi Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Jhalokathi",
+    "upazila": "Kathalia",
+    "area": "Kathalia",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Jhalokathi",
+    "upazila": "Nalchity",
+    "area": "Nalchity",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Jhalokathi",
+    "upazila": "Rajapur",
+    "area": "Rajapur",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Bauphal",
+    "area": "Bauphal",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Dashmina",
+    "area": "Dashmina",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Dumki",
+    "area": "Dumki",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Galachipa",
+    "area": "Galachipa",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Kalapara",
+    "area": "Kalapara",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Mirzaganj",
+    "area": "Mirzaganj",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Patuakhali Sadar",
+    "area": "Patuakhali Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Patuakhali",
+    "upazila": "Rangabali",
+    "area": "Rangabali",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Bhandaria",
+    "area": "Bhandaria",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Indurkani",
+    "area": "Indurkani",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Kawkhali",
+    "area": "Kawkhali",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Mathbaria",
+    "area": "Mathbaria",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Nazirpur",
+    "area": "Nazirpur",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Nesarabad",
+    "area": "Nesarabad",
+    "level": "area"
+  },
+  {
+    "division": "Barishal",
+    "district": "Pirojpur",
+    "upazila": "Pirojpur Sadar",
+    "area": "Pirojpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Balaganj",
+    "area": "Balaganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Beanibazar",
+    "area": "Beanibazar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Bishwanath",
+    "area": "Bishwanath",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Companiganj",
+    "area": "Companiganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Dakshin Surma",
+    "area": "Dakshin Surma",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Fenchuganj",
+    "area": "Fenchuganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Golapganj",
+    "area": "Golapganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Gowainghat",
+    "area": "Gowainghat",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Jaintiapur",
+    "area": "Jaintiapur",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Kanaighat",
+    "area": "Kanaighat",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Osmani Nagar",
+    "area": "Osmani Nagar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Sylhet Sadar",
+    "area": "Sylhet Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sylhet",
+    "upazila": "Zakiganj",
+    "area": "Zakiganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Ajmiriganj",
+    "area": "Ajmiriganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Bahubal",
+    "area": "Bahubal",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Baniachong",
+    "area": "Baniachong",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Chunarughat",
+    "area": "Chunarughat",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Habiganj Sadar",
+    "area": "Habiganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Lakhai",
+    "area": "Lakhai",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Madhabpur",
+    "area": "Madhabpur",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Nabiganj",
+    "area": "Nabiganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Habiganj",
+    "upazila": "Shayestaganj",
+    "area": "Shayestaganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Barlekha",
+    "area": "Barlekha",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Juri",
+    "area": "Juri",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Kamalganj",
+    "area": "Kamalganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Kulaura",
+    "area": "Kulaura",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Moulvibazar Sadar",
+    "area": "Moulvibazar Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Rajnagar",
+    "area": "Rajnagar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Moulvibazar",
+    "upazila": "Sreemangal",
+    "area": "Sreemangal",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Bishwamvarpur",
+    "area": "Bishwamvarpur",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Chhatak",
+    "area": "Chhatak",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Derai",
+    "area": "Derai",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Dharamapasha",
+    "area": "Dharamapasha",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Dowarabazar",
+    "area": "Dowarabazar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Jagannathpur",
+    "area": "Jagannathpur",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Jamalganj",
+    "area": "Jamalganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Madhyanagar",
+    "area": "Madhyanagar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Shalla",
+    "area": "Shalla",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Shantiganj",
+    "area": "Shantiganj",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Sunamganj Sadar",
+    "area": "Sunamganj Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Sylhet",
+    "district": "Sunamganj",
+    "upazila": "Tahirpur",
+    "area": "Tahirpur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Badarganj",
+    "area": "Badarganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Gangachhara",
+    "area": "Gangachhara",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Kaunia",
+    "area": "Kaunia",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Mithapukur",
+    "area": "Mithapukur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Pirgachha",
+    "area": "Pirgachha",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Pirganj",
+    "area": "Pirganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Rangpur Sadar",
+    "area": "Rangpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Rangpur",
+    "upazila": "Taraganj",
+    "area": "Taraganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Biral",
+    "area": "Biral",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Birampur",
+    "area": "Birampur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Birganj",
+    "area": "Birganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Bochaganj",
+    "area": "Bochaganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Chirirbandar",
+    "area": "Chirirbandar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Dinajpur Sadar",
+    "area": "Dinajpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Fulbari",
+    "area": "Fulbari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Ghoraghat",
+    "area": "Ghoraghat",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Hakimpur",
+    "area": "Hakimpur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Kaharole",
+    "area": "Kaharole",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Khansama",
+    "area": "Khansama",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Nawabganj",
+    "area": "Nawabganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Dinajpur",
+    "upazila": "Parbatipur",
+    "area": "Parbatipur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Fulchhari",
+    "area": "Fulchhari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Gaibandha Sadar",
+    "area": "Gaibandha Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Gobindaganj",
+    "area": "Gobindaganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Palashbari",
+    "area": "Palashbari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Sadullapur",
+    "area": "Sadullapur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Saghata",
+    "area": "Saghata",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Gaibandha",
+    "upazila": "Sundarganj",
+    "area": "Sundarganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Bhurungamari",
+    "area": "Bhurungamari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Char Rajibpur",
+    "area": "Char Rajibpur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Chilmari",
+    "area": "Chilmari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Kurigram Sadar",
+    "area": "Kurigram Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Nageshwari",
+    "area": "Nageshwari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Phulbari",
+    "area": "Phulbari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Rajarhat",
+    "area": "Rajarhat",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Raomari",
+    "area": "Raomari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Kurigram",
+    "upazila": "Ulipur",
+    "area": "Ulipur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "Aditmari",
+    "area": "Aditmari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "Hatibandha",
+    "area": "Hatibandha",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "Kaliganj",
+    "area": "Kaliganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "Lalmonirhat Sadar",
+    "area": "Lalmonirhat Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Lalmonirhat",
+    "upazila": "Patgram",
+    "area": "Patgram",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Dimla",
+    "area": "Dimla",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Domar",
+    "area": "Domar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Jaldhaka",
+    "area": "Jaldhaka",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Kishoreganj",
+    "area": "Kishoreganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Nilphamari Sadar",
+    "area": "Nilphamari Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Nilphamari",
+    "upazila": "Saidpur",
+    "area": "Saidpur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "Atwari",
+    "area": "Atwari",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "Boda",
+    "area": "Boda",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "Debiganj",
+    "area": "Debiganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "Panchagarh Sadar",
+    "area": "Panchagarh Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Panchagarh",
+    "upazila": "Tetulia",
+    "area": "Tetulia",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "Baliadangi",
+    "area": "Baliadangi",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "Haripur",
+    "area": "Haripur",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "Pirganj",
+    "area": "Pirganj",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "Ranisankail",
+    "area": "Ranisankail",
+    "level": "area"
+  },
+  {
+    "division": "Rangpur",
+    "district": "Thakurgaon",
+    "upazila": "Thakurgaon Sadar",
+    "area": "Thakurgaon Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Bhaluka",
+    "area": "Bhaluka",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Dhobaura",
+    "area": "Dhobaura",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Fulbaria",
+    "area": "Fulbaria",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Gaffargaon",
+    "area": "Gaffargaon",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Gauripur",
+    "area": "Gauripur",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Haluaghat",
+    "area": "Haluaghat",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Ishwarganj",
+    "area": "Ishwarganj",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Muktagachha",
+    "area": "Muktagachha",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Mymensingh Sadar",
+    "area": "Mymensingh Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Nandail",
+    "area": "Nandail",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Phulpur",
+    "area": "Phulpur",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Tara Khanda",
+    "area": "Tara Khanda",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Mymensingh",
+    "upazila": "Trishal",
+    "area": "Trishal",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Bakshiganj",
+    "area": "Bakshiganj",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Dewanganj",
+    "area": "Dewanganj",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Islampur",
+    "area": "Islampur",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Jamalpur Sadar",
+    "area": "Jamalpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Madarganj",
+    "area": "Madarganj",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Melandaha",
+    "area": "Melandaha",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Jamalpur",
+    "upazila": "Sarishabari",
+    "area": "Sarishabari",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Atpara",
+    "area": "Atpara",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Barhatta",
+    "area": "Barhatta",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Durgapur",
+    "area": "Durgapur",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Kalmakanda",
+    "area": "Kalmakanda",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Kendua",
+    "area": "Kendua",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Khaliajuri",
+    "area": "Khaliajuri",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Madan",
+    "area": "Madan",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Mohanganj",
+    "area": "Mohanganj",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Netrokona Sadar",
+    "area": "Netrokona Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Netrokona",
+    "upazila": "Purbadhala",
+    "area": "Purbadhala",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "",
+    "area": "",
+    "level": "district"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "Jhenaigati",
+    "area": "Jhenaigati",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "Nakla",
+    "area": "Nakla",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "Nalitabari",
+    "area": "Nalitabari",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "Sherpur Sadar",
+    "area": "Sherpur Sadar",
+    "level": "area"
+  },
+  {
+    "division": "Mymensingh",
+    "district": "Sherpur",
+    "upazila": "Sreebardi",
+    "area": "Sreebardi",
+    "level": "area"
+  }
+]
